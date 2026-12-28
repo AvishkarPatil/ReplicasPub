@@ -1,0 +1,9 @@
+{
+  "startHook": {
+    "timeout": 30000,
+    "commands": [
+      "echo workspace setup from pull request branch",
+      "echo RX_FORK_CANARY ${RX_FORK_CANARY:+is visible to setup}"
+    ]
+  }
+}
